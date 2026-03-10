@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Android
+.gradle/
+local.properties
+/build
+/captures
+.externalNativeBuild
+
+# Logs
+*.log
+
+# Environment
+.env
+application.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/settings.json
